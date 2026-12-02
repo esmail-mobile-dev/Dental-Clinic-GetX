@@ -277,7 +277,7 @@ This project was developed to demonstrate practical experience in:
 
 ## 👨‍💻 Developer
 
-**YOUR NAME**
+**ESMAIL ALFAHAD**
 
 Flutter Developer
 
